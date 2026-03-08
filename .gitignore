@@ -1,0 +1,17 @@
+build/
+*.so
+*.o
+*.egg-info/
+__pycache__/
+.pytest_cache/
+*.pyc
+dist/
+*.egg
+.eggs/
+venv/
+.vscode/
+*.swp
+*.swo
+*~
+.env
+test_jit_build.py

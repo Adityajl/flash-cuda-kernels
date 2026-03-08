@@ -1,0 +1,4 @@
+torch>=2.0
+numpy
+pytest>=7.0
+pybind11>=2.12
